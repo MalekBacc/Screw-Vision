@@ -1,0 +1,19 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Local database and inspection images
+inspection_history.db
+inspection_images/
+
+# PatchCore checkpoint (stored externally)
+checkpoints/patchcore_screw.pth
+
+# Temporary files
+*.log
+.DS_Store

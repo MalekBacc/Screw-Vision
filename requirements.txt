@@ -1,0 +1,10 @@
+
+streamlit==1.67.0
+torch
+torchvision
+anomalib==2.7.1
+pillow
+pandas
+numpy
+matplotlib
+gdown
