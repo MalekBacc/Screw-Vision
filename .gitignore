@@ -17,3 +17,4 @@ checkpoints/patchcore_screw.pth
 # Temporary files
 *.log
 .DS_Store
+results/
